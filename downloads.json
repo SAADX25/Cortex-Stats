@@ -1,21 +1,21 @@
 {
-  "updatedAt": "2026-12-16T01:14:34.971Z",
-  "attemptedAt": "2026-12-16T01:14:34.971Z",
+  "updatedAt": "2026-12-16T12:29:45.847Z",
+  "attemptedAt": "2026-12-16T12:29:45.847Z",
   "source": "github-release-assets",
   "counts": {
-    "Cortex DL": 297,
+    "Cortex DL": 300,
     "Cortex Files": 63,
-    "Cortex FX": 34,
+    "Cortex FX": 40,
     "Cortex QR": 7
   },
-  "total": 401,
+  "total": 410,
   "stale": false,
   "errors": [],
   "checkedAt": {
-    "Cortex DL": "2026-12-16T01:14:34.971Z",
-    "Cortex Files": "2026-12-16T01:14:34.971Z",
-    "Cortex FX": "2026-12-16T01:14:34.971Z",
-    "Cortex QR": "2026-12-16T01:14:34.971Z"
+    "Cortex DL": "2026-12-16T12:29:45.847Z",
+    "Cortex Files": "2026-12-16T12:29:45.847Z",
+    "Cortex FX": "2026-12-16T12:29:45.847Z",
+    "Cortex QR": "2026-12-16T12:29:45.847Z"
   },
   "ledgers": {
     "Cortex DL": {
@@ -44,10 +44,10 @@
         "781863920": 15,
         "796732757": 6,
         "809641060": 8,
-        "845155410": 6
+        "845155410": 9
       },
       "baseline": 0,
-      "total": 297
+      "total": 300
     },
     "Cortex Files": {
       "assets": {
@@ -60,17 +60,17 @@
     },
     "Cortex FX": {
       "assets": {
-        "446002073": 5,
-        "510271112": 6,
-        "598025715": 5,
+        "446002073": 6,
+        "510271112": 7,
+        "598025715": 6,
         "662996075": 2,
         "682266659": 2,
-        "693600301": 5,
-        "772333093": 2,
-        "782465126": 7
+        "693600301": 6,
+        "772333093": 3,
+        "782465126": 8
       },
       "baseline": 0,
-      "total": 34
+      "total": 40
     },
     "Cortex QR": {
       "assets": {
@@ -194,14 +194,14 @@
     },
     {
       "week": "2026-12-14",
-      "updatedAt": "2026-12-16T01:14:34.971Z",
+      "updatedAt": "2026-12-16T12:29:45.847Z",
       "counts": {
-        "Cortex DL": 297,
+        "Cortex DL": 300,
         "Cortex Files": 63,
-        "Cortex FX": 34,
+        "Cortex FX": 40,
         "Cortex QR": 7
       },
-      "total": 401
+      "total": 410
     }
   ]
 }
