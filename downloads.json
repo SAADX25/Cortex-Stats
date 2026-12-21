@@ -1,21 +1,21 @@
 {
-  "updatedAt": "2026-12-21T02:09:12.196Z",
-  "attemptedAt": "2026-12-21T02:09:12.196Z",
+  "updatedAt": "2026-12-21T08:57:29.112Z",
+  "attemptedAt": "2026-12-21T08:57:29.112Z",
   "source": "github-release-assets",
   "counts": {
-    "Cortex DL": 316,
+    "Cortex DL": 317,
     "Cortex Files": 63,
     "Cortex FX": 40,
     "Cortex QR": 7
   },
-  "total": 426,
+  "total": 427,
   "stale": false,
   "errors": [],
   "checkedAt": {
-    "Cortex DL": "2026-12-21T02:09:12.196Z",
-    "Cortex Files": "2026-12-21T02:09:12.196Z",
-    "Cortex FX": "2026-12-21T02:09:12.196Z",
-    "Cortex QR": "2026-12-21T02:09:12.196Z"
+    "Cortex DL": "2026-12-21T08:57:29.112Z",
+    "Cortex Files": "2026-12-21T08:57:29.112Z",
+    "Cortex FX": "2026-12-21T08:57:29.112Z",
+    "Cortex QR": "2026-12-21T08:57:29.112Z"
   },
   "ledgers": {
     "Cortex DL": {
@@ -45,10 +45,10 @@
         "796732757": 8,
         "809641060": 10,
         "845155410": 12,
-        "898825552": 5
+        "898825552": 6
       },
       "baseline": 0,
-      "total": 316
+      "total": 317
     },
     "Cortex Files": {
       "assets": {
@@ -206,14 +206,14 @@
     },
     {
       "week": "2026-12-21",
-      "updatedAt": "2026-12-21T02:09:12.196Z",
+      "updatedAt": "2026-12-21T08:57:29.112Z",
       "counts": {
-        "Cortex DL": 316,
+        "Cortex DL": 317,
         "Cortex Files": 63,
         "Cortex FX": 40,
         "Cortex QR": 7
       },
-      "total": 426
+      "total": 427
     }
   ]
 }
